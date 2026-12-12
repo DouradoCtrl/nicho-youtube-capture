@@ -34,26 +34,29 @@
                 href="https://www.youtube.com/channel/{{ $channel->youtube_channel_id }}"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="px-4 py-2.5 rounded-full bg-white dark:bg-[#111214] border border-white dark:border-[#1E2024] shadow-[0_4px_14px_rgba(34,37,39,0.06)] text-xs font-semibold text-[#222527] dark:text-[#F5F6F8] hover:bg-[#F5F6F8] dark:hover:bg-[#181A1D]"
+                class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-white dark:bg-[#111214] border border-white dark:border-[#1E2024] shadow-[0_4px_14px_rgba(34,37,39,0.06)] text-xs font-semibold text-[#222527] dark:text-[#F5F6F8] hover:bg-[#F5F6F8] dark:hover:bg-[#181A1D]"
             >
-                Ver no YouTube ↗
+                <span>Ver no YouTube</span>
+                <x-ui.icon name="arrow-up-right" class="w-3.5 h-3.5" />
             </a>
 
             <button
                 type="button"
                 wire:click="toggleFavorite"
-                class="px-4 py-2.5 rounded-full text-xs font-semibold transition-colors shadow-[0_4px_14px_rgba(34,37,39,0.06)] cursor-pointer {{ $channel->is_favorite ? 'bg-[#FFE171] text-[#222527]' : 'bg-white dark:bg-[#111214] border border-white dark:border-[#1E2024] text-[#222527] dark:text-[#F5F6F8] hover:bg-[#FFE171]/60 dark:hover:bg-[#181A1D]' }}"
+                class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-xs font-semibold transition-colors shadow-[0_4px_14px_rgba(34,37,39,0.06)] cursor-pointer {{ $channel->is_favorite ? 'bg-[#FFE171] text-[#222527]' : 'bg-white dark:bg-[#111214] border border-white dark:border-[#1E2024] text-[#222527] dark:text-[#F5F6F8] hover:bg-[#FFE171]/60 dark:hover:bg-[#181A1D]' }}"
             >
-                {{ $channel->is_favorite ? '★ Favorito' : '☆ Favoritar' }}
+                <x-ui.icon :name="$channel->is_favorite ? 'star-filled' : 'star'" class="w-3.5 h-3.5" />
+                <span>{{ $channel->is_favorite ? 'Favorito' : 'Favoritar' }}</span>
             </button>
 
             <button
                 type="button"
                 wire:click="refreshXray"
                 wire:loading.attr="disabled"
-                class="px-5 py-2.5 rounded-full bg-[#222527] dark:bg-[#FFE171] text-white dark:text-[#222527] text-xs font-semibold hover:bg-[#373B3E] dark:hover:bg-[#FFD84D] shadow-[0_6px_18px_rgba(34,37,39,0.16)] cursor-pointer disabled:opacity-50"
+                class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#222527] dark:bg-[#FFE171] text-white dark:text-[#222527] text-xs font-semibold hover:bg-[#373B3E] dark:hover:bg-[#FFD84D] shadow-[0_6px_18px_rgba(34,37,39,0.16)] cursor-pointer disabled:opacity-50"
             >
-                <span wire:loading.remove wire:target="refreshXray">↻ Atualizar Raio-X</span>
+                <x-ui.icon name="refresh" class="w-3.5 h-3.5" />
+                <span wire:loading.remove wire:target="refreshXray">Atualizar Raio-X</span>
                 <span wire:loading wire:target="refreshXray">Atualizando...</span>
             </button>
         </div>
