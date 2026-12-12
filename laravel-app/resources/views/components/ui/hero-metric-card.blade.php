@@ -18,8 +18,8 @@
                 <p class="text-[11px] text-white/80 dark:text-[#9CA3AF] mt-0.5">{{ $subtitle }}</p>
             @endif
         </div>
-        <span class="w-9 h-9 rounded-full border border-white/50 dark:border-white/15 bg-white/15 dark:bg-white/5 backdrop-blur-sm flex items-center justify-center text-white dark:text-[#FFE171] text-xs">
-            ↗
+        <span class="w-9 h-9 rounded-full border border-white/50 dark:border-white/15 bg-white/15 dark:bg-white/5 backdrop-blur-sm flex items-center justify-center text-white dark:text-[#FFE171]">
+            <x-ui.icon name="arrow-up-right" class="w-4 h-4" />
         </span>
     </div>
 
