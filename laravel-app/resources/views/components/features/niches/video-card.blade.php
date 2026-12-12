@@ -72,10 +72,11 @@
                         <button
                             type="button"
                             wire:click="toggleFavoriteChannel({{ $channel->id }})"
-                            class="text-[11px] px-3 py-1 rounded-full font-semibold transition-colors shrink-0 {{ $channel->is_favorite ? 'bg-[#FFE171] text-[#222527]' : 'bg-[#F5F6F8] dark:bg-[#181A1D] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#222527] dark:hover:bg-[#FFE171] hover:text-white dark:hover:text-[#222527]' }}"
+                            class="inline-flex items-center gap-1.5 text-[11px] px-3 py-1 rounded-full font-semibold transition-colors shrink-0 {{ $channel->is_favorite ? 'bg-[#FFE171] text-[#222527]' : 'bg-[#F5F6F8] dark:bg-[#181A1D] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#222527] dark:hover:bg-[#FFE171] hover:text-white dark:hover:text-[#222527]' }}"
                             title="{{ $channel->is_favorite ? 'Remover dos favoritos' : 'Favoritar concorrente' }}"
                         >
-                            {{ $channel->is_favorite ? '★ Salvo' : '☆ Favoritar' }}
+                            <x-ui.icon :name="$channel->is_favorite ? 'star-filled' : 'star'" class="w-3 h-3" />
+                            <span>{{ $channel->is_favorite ? 'Salvo' : 'Favoritar' }}</span>
                         </button>
                     @endif
                 </div>
@@ -108,14 +109,16 @@
                     @if ($investigateUrl)
                         <a
                             href="{{ $investigateUrl }}"
-                            class="inline-flex items-center px-3 py-1 rounded-full bg-[#F5F6F8] dark:bg-[#181A1D] hover:bg-[#FFE171] dark:hover:bg-[#FFE171] text-[#222527] dark:text-[#F5F6F8] dark:hover:text-[#222527] font-semibold transition-colors"
+                            class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#F5F6F8] dark:bg-[#181A1D] hover:bg-[#FFE171] dark:hover:bg-[#FFE171] text-[#222527] dark:text-[#F5F6F8] dark:hover:text-[#222527] font-semibold transition-colors"
                         >
-                            Investigar Nicho →
+                            <span>Investigar Nicho</span>
+                            <x-ui.icon name="arrow-right" class="w-3 h-3" />
                         </a>
                     @endif
                     @if ($channel)
-                        <a href="{{ route('competitors.show', $channel) }}" class="text-[#222527] dark:text-[#FFE171] hover:text-[#FF7162] font-semibold transition-colors">
-                            Raio-X →
+                        <a href="{{ route('competitors.show', $channel) }}" class="inline-flex items-center gap-1 text-[#222527] dark:text-[#FFE171] hover:text-[#FF7162] font-semibold transition-colors">
+                            <span>Raio-X</span>
+                            <x-ui.icon name="arrow-right" class="w-3 h-3" />
                         </a>
                     @endif
                 </div>
