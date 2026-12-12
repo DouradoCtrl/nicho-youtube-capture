@@ -37,18 +37,19 @@
                     type="button"
                     wire:click="refreshNiche"
                     wire:loading.attr="disabled"
-                    class="w-10 h-10 rounded-full bg-white dark:bg-[#111214] border border-white dark:border-[#1E2024] shadow-[0_4px_14px_rgba(34,37,39,0.06)] text-[#222527] dark:text-[#F5F6F8] hover:bg-[#FFE171] dark:hover:bg-[#FFE171] dark:hover:text-[#222527] transition-colors flex items-center justify-center text-sm"
+                    class="w-10 h-10 rounded-full bg-white dark:bg-[#111214] border border-white dark:border-[#1E2024] shadow-[0_4px_14px_rgba(34,37,39,0.06)] text-[#222527] dark:text-[#F5F6F8] hover:bg-[#FFE171] dark:hover:bg-[#FFE171] dark:hover:text-[#222527] transition-colors flex items-center justify-center"
                     title="Atualizar snapshot (consome cota)"
                 >
-                    ↻
+                    <x-ui.icon name="refresh" class="w-4 h-4" />
                 </button>
 
                 <button
                     type="button"
                     wire:click="toggleSaveNiche"
-                    class="px-5 py-2.5 rounded-full text-xs font-semibold transition-all shadow-[0_4px_14px_rgba(34,37,39,0.06)] {{ $activeNiche->is_saved ? 'bg-[#FFE171] text-[#222527]' : 'bg-white dark:bg-[#111214] border border-white dark:border-[#1E2024] text-[#222527] dark:text-[#F5F6F8] hover:bg-[#FFE171]/60 dark:hover:bg-[#181A1D]' }}"
+                    class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-xs font-semibold transition-all shadow-[0_4px_14px_rgba(34,37,39,0.06)] {{ $activeNiche->is_saved ? 'bg-[#FFE171] text-[#222527]' : 'bg-white dark:bg-[#111214] border border-white dark:border-[#1E2024] text-[#222527] dark:text-[#F5F6F8] hover:bg-[#FFE171]/60 dark:hover:bg-[#181A1D]' }}"
                 >
-                    {{ $activeNiche->is_saved ? '★ Nicho Salvo' : '+ Salvar Nicho' }}
+                    <x-ui.icon :name="$activeNiche->is_saved ? 'star-filled' : 'star'" class="w-3.5 h-3.5" />
+                    <span>{{ $activeNiche->is_saved ? 'Nicho Salvo' : 'Salvar Nicho' }}</span>
                 </button>
             </div>
         @endif
