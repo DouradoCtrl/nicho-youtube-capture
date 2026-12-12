@@ -60,10 +60,11 @@
                                 type="button"
                                 wire:click="consultMarket"
                                 wire:loading.attr="disabled"
-                                class="px-3.5 py-1.5 rounded-full bg-[#F5F6F8] dark:bg-[#181A1D] text-xs font-semibold text-[#222527] dark:text-[#F5F6F8] hover:bg-[#FFE171] dark:hover:bg-[#FFE171] dark:hover:text-[#222527] transition-colors cursor-pointer"
+                                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#F5F6F8] dark:bg-[#181A1D] text-xs font-semibold text-[#222527] dark:text-[#F5F6F8] hover:bg-[#FFE171] dark:hover:bg-[#FFE171] dark:hover:text-[#222527] transition-colors cursor-pointer"
                                 title="Atualizar esta aba (~101 unidades de cota)"
                             >
-                                <span wire:loading.remove wire:target="consultMarket">↻ Atualizar</span>
+                                <x-ui.icon name="refresh" class="w-3.5 h-3.5" />
+                                <span wire:loading.remove wire:target="consultMarket">Atualizar</span>
                                 <span wire:loading wire:target="consultMarket">Atualizando...</span>
                             </button>
                         </div>
@@ -171,9 +172,10 @@
                                         <button
                                             type="button"
                                             wire:click="openXrayForEntry({{ $row['id'] }})"
-                                            class="px-3 py-1.5 rounded-full bg-white dark:bg-[#111214] border border-[#E5E7EB] dark:border-[#24272C] text-xs font-semibold text-[#222527] dark:text-[#F5F6F8] hover:border-[#222527] dark:hover:border-[#FFE171] transition-colors cursor-pointer"
+                                            class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white dark:bg-[#111214] border border-[#E5E7EB] dark:border-[#24272C] text-xs font-semibold text-[#222527] dark:text-[#F5F6F8] hover:border-[#222527] dark:hover:border-[#FFE171] transition-colors cursor-pointer"
                                         >
-                                            Raio-X →
+                                            <span>Raio-X</span>
+                                            <x-ui.icon name="arrow-right" class="w-3 h-3" />
                                         </button>
                                     @endif
                                 </div>
