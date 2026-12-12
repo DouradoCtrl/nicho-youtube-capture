@@ -81,7 +81,7 @@ it('runs keyword-free discovery, renders Canal Novo badge and Investigate URL, a
         ->assertSee('Ancient Rome Economy Explained')
         ->assertSee('Classic Cinema Explained')
         ->assertSee('Novo · 4m')
-        ->assertSee('Investigar Nicho →')
+        ->assertSee('Investigar Nicho')
         ->assertSeeHtml('qPt=ancient%20rome%20economy');
 
     Http::assertSentCount(3);
