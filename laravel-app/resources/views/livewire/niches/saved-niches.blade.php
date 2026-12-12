@@ -79,9 +79,10 @@
                             <button
                                 type="button"
                                 wire:click="refreshNiche({{ $niche->id }})"
-                                class="px-3.5 py-2 rounded-full bg-[#F5F6F8] dark:bg-[#181A1D] text-[#222527] dark:text-[#F5F6F8] font-semibold hover:bg-[#FFE171] dark:hover:bg-[#FFE171] dark:hover:text-[#222527]"
+                                class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#F5F6F8] dark:bg-[#181A1D] text-[#222527] dark:text-[#F5F6F8] font-semibold hover:bg-[#FFE171] dark:hover:bg-[#FFE171] dark:hover:text-[#222527]"
                             >
-                                ↻ Atualizar
+                                <x-ui.icon name="refresh" class="w-3.5 h-3.5" />
+                                <span>Atualizar</span>
                             </button>
                         </div>
                         <button
