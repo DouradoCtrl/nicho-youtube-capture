@@ -100,9 +100,9 @@
                     type="button"
                     wire:click="closeSearchModal"
                     aria-label="Fechar busca"
-                    class="w-8 h-8 rounded-full bg-[#F5F6F8] dark:bg-[#181A1D] text-[#6B7280] dark:text-[#9CA3AF] hover:text-[#222527] dark:hover:text-white flex items-center justify-center text-xs shrink-0 cursor-pointer"
+                    class="w-8 h-8 rounded-full bg-[#F5F6F8] dark:bg-[#181A1D] text-[#6B7280] dark:text-[#9CA3AF] hover:text-[#222527] dark:hover:text-white flex items-center justify-center shrink-0 cursor-pointer"
                 >
-                    ✕
+                    <x-ui.icon name="x" class="w-4 h-4" />
                 </button>
             </div>
 
