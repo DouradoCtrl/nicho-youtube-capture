@@ -55,7 +55,7 @@
                     class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-white dark:bg-[#111214] border border-white dark:border-[#1E2024] shadow-[0_4px_14px_rgba(34,37,39,0.06)] text-xs font-semibold text-[#222527] dark:text-[#F5F6F8] hover:bg-[#FFE171] dark:hover:bg-[#FFE171] dark:hover:text-[#222527] transition-colors disabled:opacity-50"
                     title="Atualizar snapshot (consome ~102 unidades de cota)"
                 >
-                    <span>↻</span>
+                    <x-ui.icon name="refresh" class="w-3.5 h-3.5" />
                     <span wire:loading.remove wire:target="refreshDiscovery">Atualizar</span>
                     <span wire:loading wire:target="refreshDiscovery">Atualizando...</span>
                 </button>
