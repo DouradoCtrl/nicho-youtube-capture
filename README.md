@@ -28,6 +28,9 @@ Aplicação web local (sem autenticação) para descoberta de nichos, identifica
 ### Raio-X do Concorrente
 ![Raio-X do Concorrente](galeria/05-raio-x-concorrente.png)
 
+### Ranking de Similares
+![Ranking de Similares](galeria/06-ranking-similares.png)
+
 ## Stack e Arquitetura
 
 - **Backend**: PHP 8.5, Laravel 13, Livewire 4, SQLite
