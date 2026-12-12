@@ -43,7 +43,7 @@
                 aria-label="Fechar aviso"
                 class="text-[#9CA3AF] hover:text-[#222527] dark:hover:text-white shrink-0 cursor-pointer"
             >
-                ✕
+                <x-ui.icon name="x" class="w-3.5 h-3.5" />
             </button>
         </div>
     </template>
