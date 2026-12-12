@@ -24,25 +24,25 @@ class NicheDiscoveryService
      */
     public const STYLE_PRESETS = [
         'explainers' => [
-            'label' => 'Explicações & Análises',
+            'label' => 'Explicações e Análises',
             'description' => 'Vídeos explicativos, ensaios e análises aprofundadas',
             'US' => 'explained OR "why nobody" OR "how actually works"',
             'BR' => 'explicado OR "a verdade sobre" OR "como funciona"',
         ],
         'recaps' => [
-            'label' => 'Resumos & Recaps',
+            'label' => 'Resumos e Recaps',
             'description' => 'Recaps de filmes, séries, animes, manhwas e histórias',
             'US' => 'recap OR "full story" OR "ending explained"',
             'BR' => 'resumo OR "história completa" OR "final explicado"',
         ],
         'stories' => [
-            'label' => 'Histórias & Mistérios',
+            'label' => 'Histórias e Mistérios',
             'description' => 'Storytelling, casos reais, mistérios e narrativas dark',
             'US' => '"untold story" OR "dark truth" OR "mystery of"',
             'BR' => '"história real" OR mistério OR "lado sombrio"',
         ],
         'lists' => [
-            'label' => 'Curiosidades & Listas',
+            'label' => 'Curiosidades e Listas',
             'description' => 'Top 10, fatos raros e detalhes escondidos',
             'US' => '"top 10" OR "facts about" OR "things you missed"',
             'BR' => 'curiosidades OR "top 10" OR "detalhes que você"',
@@ -54,7 +54,7 @@ class NicheDiscoveryService
             'BR' => 'documentário OR "ascensão e queda" OR "a história de"',
         ],
         'guides' => [
-            'label' => 'Guias & Tutoriais',
+            'label' => 'Guias e Tutoriais',
             'description' => 'Guias completos, passo a passo e aprendizados rápidos',
             'US' => '"complete guide" OR "beginner guide" OR "step by step"',
             'BR' => '"guia completo" OR "como fazer" OR "passo a passo"',
